@@ -4,9 +4,9 @@
 
 Everything here comes from Python: the houses, a banyan with 39,300 leaves, 13 villagers, the animals, the light and the sky. There is no image generator, no downloaded 3D model and no photo in it. Blender, used as a Python library, works out the light.
 
-![The scene being built](media/how-it-was-made.gif)
+[![The scene being built](media/how-it-was-made.gif)](https://youtu.be/ksC3Zqifumg)
 
-[The full film with music](media/how-it-was-made.mp4) (53 seconds) shows the scene coming together in nine steps. It is not a screen recording: each stage was rendered separately, in a tidier order than the real work.
+**[Watch the full film with music on YouTube](https://youtu.be/ksC3Zqifumg)** (53 seconds), or open the [square version](media/how-it-was-made.mp4) in this repository. It shows the scene coming together in nine steps. It is not a screen recording: each stage was rendered separately, in a tidier order than the real work.
 
 ## Run it
 
