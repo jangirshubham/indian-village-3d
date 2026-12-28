@@ -1,0 +1,10 @@
+# Python 3.13 (bpy 5.1 and later exist for no other version). ffmpeg must be installed as well.
+# Ubuntu without a desktop also needs: apt install ffmpeg libcairo2 libgl1 libsm6 libxi6 libxkbcommon0 libxfixes3 libxrender1 libxext6
+bpy==5.3.1
+numpy==2.5.5
+scipy==1.18.1
+scikit-image==0.26.0
+opencv-python-headless==5.1.0.95
+cairocffi==1.7.1
+OpenEXR==3.5.5
+pillow==13.0.0

@@ -1,0 +1,7 @@
+# made on the way, up to several GB
+work/
+work-*/
+out/
+*.skill
+.venv/
+__pycache__/
