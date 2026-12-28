@@ -35,7 +35,7 @@ Finished files go to `village/out/`, drafts to `village/work-0.4/`.
 | `kit/stages.py`, `prep.py`, `film.py`, `music.py` | the build film and its synthesised soundtrack |
 | `examples/lighthouse` | a much smaller scene made with the same kit: the best place to start your own |
 | `examples/parts` | one picture of every ready-made part |
-| `skill/` | guides to the kit |
+| `skill/` | guides to the kit; `python skill/pack.py` packs it all as a Claude skill |
 
 ![The lighthouse example](media/lighthouse.jpg)
 
