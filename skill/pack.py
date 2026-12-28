@@ -11,7 +11,7 @@ import zipfile
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 out = os.path.join(sys.argv[1] if len(sys.argv) > 1 else '.', 'code-3d-scenes.skill')
-files = subprocess.check_output(['git', 'ls-files', 'kit', 'village', 'examples', 'requirements.txt', 'skill', 'media/parts.jpg'], text=True).split('\n')
+files = subprocess.check_output(['git', 'ls-files', 'kit', 'village', 'examples', 'requirements.txt', 'LICENSE', 'skill', 'media/parts.jpg'], text=True).split('\n')
 with zipfile.ZipFile(out, 'w', zipfile.ZIP_DEFLATED) as z:
     for f in filter(None, files):
         if f != 'skill/pack.py':

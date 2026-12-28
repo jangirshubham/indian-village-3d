@@ -41,6 +41,6 @@ Finished files go to `village/out/`, drafts to `village/work-0.4/`.
 
 ## Licence
 
-No licence has been chosen yet. The scripts use Blender's Python API, and [Blender asks](https://www.blender.org/about/license/) that published scripts of that kind carry a GPL-compatible licence, so decide that before making this repository public. The fonts in `kit/fonts` are under the SIL Open Font License.
+The code is under the [GNU General Public License v3.0](LICENSE): use and change it freely, and if you share your version, share it under the same licence. This also fits [what Blender asks](https://www.blender.org/about/license/) of published scripts that use its Python API. The fonts in `kit/fonts` are under the SIL Open Font License.
 
 Written with Claude.
